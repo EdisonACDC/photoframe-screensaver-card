@@ -1,0 +1,7 @@
+{
+  "name": "PhotoFrame Screensaver Card",
+  "content_in_root": false,
+  "filename": "photoframe-screensaver-card.js",
+  "render_readme": true,
+  "homeassistant": "2024.1.0"
+}

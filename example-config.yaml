@@ -1,0 +1,41 @@
+# Esempio Configurazione PhotoFrame Screensaver Card
+# Copia questo in una card della tua dashboard Lovelace
+
+# ========== CONFIGURAZIONE BASE ==========
+type: custom:photoframe-screensaver-card
+addon_url: http://homeassistant.local:5000
+
+# ========== CONFIGURAZIONE COMPLETA ==========
+# type: custom:photoframe-screensaver-card
+# addon_url: http://homeassistant.local:5000    # URL dell'add-on PhotoFrame
+# idle_timeout: 30                              # Secondi prima screensaver (default: 30)
+# slideshow_interval: 15                        # Secondi tra foto (default: 15)
+# transition_effect: fade                       # Effetto: fade | slideLeft | slideRight | zoomIn | kenBurns
+# show_controls: true                           # Mostra controlli play/pause (default: true)
+# card_height: 400                              # Altezza card in pixel (default: 400)
+
+# ========== ESEMPIO 1: Ken Burns Cinematografico ==========
+# type: custom:photoframe-screensaver-card
+# addon_url: http://homeassistant.local:5000
+# idle_timeout: 20
+# slideshow_interval: 20
+# transition_effect: kenBurns
+# card_height: 600
+
+# ========== ESEMPIO 2: Slideshow Veloce ==========
+# type: custom:photoframe-screensaver-card
+# addon_url: http://homeassistant.local:5000
+# idle_timeout: 15
+# slideshow_interval: 5
+# transition_effect: slideLeft
+# show_controls: false
+# card_height: 300
+
+# ========== ESEMPIO 3: Screensaver Solo (No Controlli) ==========
+# type: custom:photoframe-screensaver-card
+# addon_url: http://homeassistant.local:5000
+# idle_timeout: 10
+# slideshow_interval: 15
+# transition_effect: fade
+# show_controls: false
+# card_height: 800
